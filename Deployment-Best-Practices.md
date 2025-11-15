@@ -1,5 +1,3 @@
-# Ansible Automation Platform Deployment - Best Practices
-
 ## **Architecture Overview**
 
 A standard Red Hat Ansible Automation Platform deployment includes automation controller for the control plane, automation mesh for distributed work, private automation hub for content management, and Event-Driven Ansible for event handling.
