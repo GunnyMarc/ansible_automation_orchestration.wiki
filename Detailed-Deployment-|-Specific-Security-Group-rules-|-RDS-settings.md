@@ -1,6 +1,6 @@
 ## Detailed breakdown of the AWS prerequisite steps, such as the specific Security Group rules and the recommended RDS settings
 
-. VPC and Subnet Infrastructure
+### 1. VPC and Subnet Infrastructure
 
 Your foundation must be a highly available VPC.
 
